@@ -8,9 +8,13 @@ o’hana! (Changed from Team Go!)
 _____________________________________________________________________________________
 ## Problem Statement
 Leaving the comfy and tidy homes of your parents and moving into a house or apartment with others can be a stressful and disorganized ordeal. Splitting up responsibilities among your housemates oftentimes leads to conflict and overall awkwardness. Chores around the house can go unfinished, which leads to dirty and unhealthy living environments. Current methods of distributing house responsibilities such as verbal communication and whiteboard chore sheets are unreliable, inconvenient, and outdated.
+
 The problem we are addressing is the lack of a modern means of responsibility sharing that is convenient and reliable. Current whiteboard chore sheets depend too much on manual re-drawing while verbal organization is inherently unorganized. 
+
 Our team designed a survey to better understand the demographics of our target audience, whether they are satisfied by their current chore management system and their interest in our product. The link to our survey can be found in the Appendix section of this document.
+
 Out of 50 total respondents, our survey results revealed that while only 8.5% currently use a chore chart, 50% would use Alexa to manage their chores if it was available. Also, less than half (46.9%) of respondents are satisfied with the cleanliness of their home. With this information, it’s apparent that many are not taking measures to organize their homes responsibilities (possibly due to the current lack of convenient methods) which is resulting in messy homes.
+
 With current and accessible technology, the convenience of responsibility sharing can be extremely improved. This could lead to more productive and healthier living environments, while simultaneously decreasing roommate conflict. It’s time to enter a more modern realm of house organization.
 
 ## Solution Statement 
@@ -22,6 +26,7 @@ Our first step towards finding a solution to the problem outlined above was iden
 | Early tech adopters | A way to integrate their latest gadget into their everyday lives |
 
 We intend to create an Alexa skill that would enable roommates and housemates to efficiently manage their household responsibilities. The primary means of adjusting settings for the skill will be through a web app which we will develop in combination with the skill. Our users will initially use a web application to add users and chores. 
+
 We want to present the skill as a convenience over traditional ways of managing chores. We want our users to figure out their chores without pulling out a device or going to a computer. Because of Alexa’s omnipresence (in the room, a few feet away from them), users are able to figure out their chores seamlessly. There are important distinctions to the two parts of our deliverable.
 
 | Use Cases for Web App |Use Cases for the Alexa Skill |
@@ -58,8 +63,11 @@ As illustrated in the database structure later in the document, it is possible f
 
 ## Data Flow
 We have decided to split the app into two components: a web app and the Alexa skill. The use cases for the web app and Alexa were detailed earlier. The web app is the entry point for the users to input their information. The web app would authenticate users using their Amazon credentials. 
+
 Alexa’s Skills Kit allows account linking for skills that connect to an external system. We plan to use this provision to enable the roommate who owns the Amazon Echo to manage roommates and chore assignments within the skill.
+
 After logging in, the user is able to manage their roommates and chore assignments. Any updates to roommate information or chore assignments are written to Google Firebase’s database in the backend. The Firebase database structure can be found at the end of this section.
+
 For the scope of this project, the Alexa skill has two uses; these were described in the document earlier. Upon invoking the key functions, the lambda function will connect to Firebase and get the corresponding user data. Any updates to the data (such as marking a task as done) will be updated in the Firebase database as well.
 
 http://prntscr.com/j45l3t (Database Structure Image)
