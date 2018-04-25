@@ -1,1 +1,1 @@
-See Requirement-3.pdf on repository
+File Path: https://github.com/INFO461-Team-Go/Team-Go/blob/master/Requirements%20List-3.pdf
